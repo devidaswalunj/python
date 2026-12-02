@@ -1,0 +1,9 @@
+multitasking
+
+2 type 
+multiprocessing:   different process  
+multithreading :    1 process with multitasking
+
+
+create thread 3 ways 
+
