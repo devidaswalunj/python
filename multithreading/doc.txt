@@ -7,3 +7,40 @@ multithreading :    1 process with multitasking
 
 create thread 3 ways 
 
+change name
+1) current_thread().name="java"
+2)th1=Thread(target=f1, name="python")
+
+ident: thread id
+1)print("f1 thread ident: ",th1.ident)
+main thread
+2)current_thread().name="fortune"
+print("main thread ident: ",current_thread().ident)
+
+active command=check active thread
+print("current active thread:", active_count())
+
+enumerate()
+<Thread(child1, started 11120)>
+
+isAlive()
+
+time()
+#th1.join()# wait for child thread to complete its execution
+th1.join(8)# wait for child thread to complete its execution for 8 seconds
+
+daemon
+
+
+synchronzation
+ define 3 way
+  lock
+  rlock reentered use in nasted and recursive
+
+  semaphore
+  run the 2 or more thread give thread number 
+
+  intre thread communication
+  event    methods= wait wait(seconds) set clear
+  condition --rlock
+  queue-fifo   put() -producer,,,  get() consumer

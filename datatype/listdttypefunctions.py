@@ -71,24 +71,24 @@
 # print(l1)
 
 #insert()
-l6=[10,20,30,40,50,60]
-l6.insert(2,500)
-print(l6)
+# l6=[10,20,30,40,50,60]
+# l6.insert(2,500)
+# print(l6)
 
 #extend()
-l1=[10,20,30,40,50,60]
-l2=[700,800]
-l1.extend(l2)
-print(l1)
+# l1=[10,20,30,40,50,60]
+# l2=[700,800]
+# l1.extend(l2)
+# print(l1)
 
-l3="java"
-l1.extend(l3)
-print(l1)
+# l3="java"
+# l1.extend(l3)
+# print(l1)
 
-l1=[10,20,30,40,50,60]
-l2=[500,600]
-l1.append(l2)   #it add at it is in the list
-print(l1)
+# l1=[10,20,30,40,50,60]
+# l2=[500,600]
+# l1.append(l2)   #it add at it is in the list
+# print(l1)
 
 
 #remove()
@@ -110,9 +110,9 @@ print(l1)
 # # l1.clear()
 # # print(l1)
 
-
-# #del l1[4]
-# print(l1)
+# l1=[10,20,30,40,50,60]
+# # del l1[4]
+# # print(l1)
 
 # del l1
 # print(l1)  #error
@@ -141,10 +141,10 @@ print(l1)
 # #IMP
 # #aliasing and cloning
 # #1 aliasing use =
-# l1=[10,20,30,40]
-# l2=l1
-# print("address of l1:", id(l1))
-# print("address of l2:", id(l2))
+l1=[10,20,30,40]
+l2=l1
+print("address of l1:", id(l1))
+print("address of l2:", id(l2))
 # l1[2]=100
 # print(l1)
 # print(l2)
@@ -177,7 +177,7 @@ print(l1)
 # #mathematicl + ,*
 # l1=[10,20,30,40,60]
 # l2=[10,20,30,70,50]
-# print(l1+l1)
+# print(l1+l2)
 # print(l1*3)
 
 # #relational op <,> ,<=,=>,!=
