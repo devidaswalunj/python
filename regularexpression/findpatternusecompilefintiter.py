@@ -1,18 +1,67 @@
+#reverse check
 import  re
 
-#finditer() of re module
-p=input("enter the pattern:  ")
+#charector classes using shortcut 
+#\s,\S  finding space/avoiding space
+#\d,\D find digit/ avoiding digit
+#\w,\W find only charatetor and digit / finding only special character
+#. give all
 s1=input("enter the main string:  ")
+pattern=input("enter the pattern:  ")
 
-matches=re.finditer(p,s1)
-count=0
+matches=re.finditer(pattern,s1)
 for match in matches:
-    print("start position: ",match.start())
     print("group: ",match.group())
-    print("end position: ",match.end())
-    print("___________________________________________________________")
-    count+=1
-print("number of pattern occurence:", count)
+
+
+
+
+
+#charecter classess 
+# [abc]: it find the abc maching charector
+# [^abc]: it avoid abc charector
+#[a-z]
+# [A-Z]
+#[0-9]
+#[a-zA-Z]
+#[a-zA-Z0-9]
+#[0-9]
+# s1=input("enter the main string:  ")
+# pattern=input("enter the pattern:  ")
+
+# matches=re.finditer(pattern,s1)
+# for match in matches:
+#     print("group: ",match.group())
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#finditer() of re module
+# p=input("enter the pattern:  ")
+# s1=input("enter the main string:  ")
+
+# matches=re.finditer(p,s1)
+# count=0
+# for match in matches:
+#     print("start position: ",match.start())
+#     print("group: ",match.group())
+#     print("end position: ",match.end())
+#     print("___________________________________________________________")
+#     count+=1
+# print("number of pattern occurence:", count)
 
 
 

@@ -44,3 +44,16 @@ synchronzation
   event    methods= wait wait(seconds) set clear
   condition --rlock
   queue-fifo   put() -producer,,,  get() consumer
+
+
+  regular expression
+
+  Quantifier
+
+
+  match()=
+  fullmatch()=
+  search()
+  findall([])
+  sub()
+  subn()
