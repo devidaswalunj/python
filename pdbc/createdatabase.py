@@ -21,8 +21,14 @@ cur.execute(q)
 # q="insert into employees(eid, ename, esalary) values(101,'om',25000) ,(104,'sagar',40000), (105, 'tom', 35000), (106,'sai',55000);"
 # cur.execute(q)
 #q="update employees set esalary=50000 where eid=101;"
-q="delete from employees where eid=103"
+# q="delete from employees where eid=104"
+# cur.execute(q)
+# conn.commit()
+# print(f"{cur.rowcount} record update")
+q="select * from employee;"
 cur.execute(q)
-conn.commit()
+data=cur.fetchall()
+print(data)
+
 cur.close()
 conn.close()
